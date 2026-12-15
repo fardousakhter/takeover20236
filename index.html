@@ -57,47 +57,6 @@
             animation: marqueeScroll 22s linear infinite;
         }
 
-        /* Filmstrip / Perforated Ticket Frame - Strict Landscape Ratio */
-        .ticket-outer-frame {
-            background-color: #1B3358;
-            padding: 6px 5px;
-            border-radius: 3px;
-            position: relative;
-            aspect-ratio: 2.15 / 1;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            overflow: hidden;
-        }
-
-        .filmstrip-holes {
-            display: flex;
-            justify-content: space-between;
-            gap: 3.5px;
-            padding: 0 1px;
-            height: 4px;
-            flex-shrink: 0;
-        }
-
-        .filmstrip-hole {
-            height: 4px;
-            flex: 1;
-            background-color: #FFFFFF;
-            border-radius: 0.5px;
-            opacity: 0.94;
-        }
-
-        /* Subtle Guilloche / Wave SVG background pattern for ticket */
-        .ticket-cream-bg {
-            background-color: #F4EFE6;
-            background-image: radial-gradient(circle at 22% 28%, rgba(45, 27, 78, 0.03) 0%, transparent 60%),
-                              repeating-linear-gradient(45deg, rgba(180, 168, 145, 0.05) 0px, rgba(180, 168, 145, 0.05) 1px, transparent 1px, transparent 5px);
-        }
-
-        .ticket-stub-bg {
-            background-color: #E6E0F0;
-        }
-
         /* Custom Modal Backdrop */
         .modal-backdrop {
             background-color: rgba(17, 17, 17, 0.55);
@@ -221,7 +180,7 @@
 
                 <!-- Attendee Name -->
                 <div class="text-[17.5px] font-extrabold text-[#111111] mb-4">
-                    Abishek sudan
+                    Abishhek sudan
                 </div>
 
                 <hr class="border-gray-200 mb-4">
@@ -341,170 +300,14 @@
                     Your verified ticket
                 </h3>
 
-                <!-- Visual Ticket Card with Strict Landscape Aspect Ratio (~2.15:1) -->
-                <div id="visualTicketCard" class="ticket-outer-frame shadow-md mb-4 select-none">
-                    <!-- Top Filmstrip Perforations -->
-                    <div class="filmstrip-holes mb-[4px]" aria-hidden="true">
-                        <div class="filmstrip-hole"></div><div class="filmstrip-hole"></div><div class="filmstrip-hole"></div><div class="filmstrip-hole"></div>
-                        <div class="filmstrip-hole"></div><div class="filmstrip-hole"></div><div class="filmstrip-hole"></div><div class="filmstrip-hole"></div>
-                        <div class="filmstrip-hole"></div><div class="filmstrip-hole"></div><div class="filmstrip-hole"></div><div class="filmstrip-hole"></div>
-                        <div class="filmstrip-hole"></div><div class="filmstrip-hole"></div><div class="filmstrip-hole"></div><div class="filmstrip-hole"></div>
-                        <div class="filmstrip-hole"></div><div class="filmstrip-hole"></div><div class="filmstrip-hole"></div><div class="filmstrip-hole"></div>
-                        <div class="filmstrip-hole"></div><div class="filmstrip-hole"></div><div class="filmstrip-hole"></div><div class="filmstrip-hole"></div>
-                    </div>
-
-                    <!-- Inner Ticket Split Body -->
-                    <div class="flex flex-1 min-h-0 rounded-[1.5px] overflow-hidden bg-white">
-                        <!-- Left ~76% Cream Main Ticket Body -->
-                        <div class="w-[76%] ticket-cream-bg px-2.5 py-1.5 relative flex flex-col justify-between border-r border-dashed border-gray-400 overflow-hidden">
-                            <!-- Faint Watermark 'D' on Upper-Right -->
-                            <div class="absolute right-2 top-0.5 text-[76px] font-black text-[#1B3358]/[0.07] leading-none pointer-events-none select-none">
-                                D
-                            </div>
-
-                            <!-- Top Row: Small 'Take OVER2026' Logo + Dark Purple 'ENTRY PASS' Pill -->
-                            <div class="flex items-center justify-between leading-none">
-                                <div class="flex items-center">
-                                    <span class="text-[6.5px] font-bold italic text-blue-600 mr-0.5">Take</span>
-                                    <span class="text-[6.5px] font-black text-gray-900 tracking-tight">OVER</span>
-                                    <span class="text-[6.5px] font-black text-rose-600 tracking-tight">2026</span>
-                                </div>
-                                <span class="px-1.5 py-[1.5px] rounded-full bg-[#241B4B] text-white text-[4.2px] font-bold tracking-wider uppercase">
-                                    ENTRY PASS
-                                </span>
-                            </div>
-
-                            <!-- Upper-Middle: BGSBU Circular Crest + Event Title Block -->
-                            <div class="flex items-center gap-2 my-[1px]">
-                                <!-- University Crest SVG Emblem -->
-                                <div class="w-7 h-7 flex-shrink-0 flex items-center justify-center">
-                                    <svg viewBox="0 0 64 74" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
-                                        <path d="M32 4C18 4 10 12 10 26V44C10 57 32 68 32 68C32 68 54 57 54 44V26C54 12 46 4 32 4Z" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="3.2"/>
-                                        <path d="M32 9C21 9 15 15 15 26V42C15 52 32 61 32 61C32 61 49 52 49 42V26C49 15 43 9 32 9Z" fill="#E0F2FE" stroke="#15803D" stroke-width="2.2"/>
-                                        <circle cx="32" cy="22" r="5" fill="#FACC15"/>
-                                        <path d="M17 42L27 26L34 36L40 28L47 42H17Z" fill="#1E3A5F"/>
-                                        <rect x="27" y="38" width="10" height="14" rx="1" fill="#FFFFFF" stroke="#111" stroke-width="1.3"/>
-                                        <path d="M12 52C20 58 44 58 52 52" stroke="#16A34A" stroke-width="4.5" stroke-linecap="round"/>
-                                    </svg>
-                                </div>
-
-                                <div class="min-w-0 flex-1 leading-none">
-                                    <div class="text-[4.2px] font-bold tracking-widest text-gray-600 uppercase mb-[1px]">
-                                        FOR ONE PERSON ONLY
-                                    </div>
-                                    <div class="text-[11px] font-black text-[#241B4B] leading-none tracking-tight">
-                                        TAKEOVER 2026
-                                    </div>
-                                    <div class="inline-block px-1.5 py-[1.5px] rounded-full bg-[#2B1B4D] text-white text-[4px] font-bold tracking-wider uppercase my-[1.5px]">
-                                        LIVE MUSIC • CONCERT NIGHT
-                                    </div>
-                                    <div class="text-[4.8px] font-extrabold text-gray-800 uppercase leading-none whitespace-nowrap">
-                                        SUFI NIGHT &amp; CELEBRITY CONCERT
-                                    </div>
-                                    <div class="text-[4.3px] font-medium text-gray-600 leading-none mt-[1px]">
-                                        Featuring Masoom Sharma
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Middle Row: Admit Attendee + Dates & Venue -->
-                            <div class="grid grid-cols-12 gap-1 pt-[2px] border-t border-gray-300/80 leading-[1.15]">
-                                <div class="col-span-5 min-w-0">
-                                    <div class="text-[3.8px] font-bold text-gray-500 uppercase">ADMIT ATTENDEE</div>
-                                    <div class="text-[6px] font-black text-gray-900 whitespace-nowrap truncate">Abishek sudan</div>
-                                    <div class="text-[4.2px] font-semibold text-gray-600 whitespace-nowrap">BGSBU Students</div>
-                                </div>
-                                <div class="col-span-7 min-w-0">
-                                    <div class="mb-[1.5px]">
-                                        <div class="text-[3.8px] font-bold text-gray-500 uppercase">DATES</div>
-                                        <div class="text-[4.5px] font-bold text-gray-900 whitespace-nowrap">15 December 2026 - 17 December 2026</div>
-                                    </div>
-                                    <div>
-                                        <div class="text-[3.8px] font-bold text-gray-500 uppercase">VENUE</div>
-                                        <div class="text-[4.5px] font-bold text-gray-900 whitespace-nowrap truncate">Baba Ghulam Shah Badshah University (BGSBU), Rajouri</div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Lower Row: 3 Compact Columns (Booking Ref/Institution, Ticket ID/Department, Contact) -->
-                            <div class="grid grid-cols-12 gap-1 pt-[2px] border-t border-gray-300/70 leading-[1.12]">
-                                <div class="col-span-5 min-w-0">
-                                    <div class="text-[3.6px] text-gray-500 uppercase font-bold">BOOKING REFERENCE</div>
-                                    <div class="font-mono-code text-[4.3px] font-bold text-gray-900 whitespace-nowrap">TKV26-SV6M45</div>
-                                    <div class="text-[3.6px] text-gray-500 uppercase font-bold mt-[1px]">INSTITUTION</div>
-                                    <div class="text-[4.1px] font-bold text-gray-800 leading-[1.08] line-clamp-2">Baba Ghulam Shah Badshah University (BGSBU)</div>
-                                </div>
-                                <div class="col-span-4 min-w-0">
-                                    <div class="text-[3.6px] text-gray-500 uppercase font-bold">TICKET ID</div>
-                                    <div class="font-mono-code text-[4.1px] font-bold text-gray-900 whitespace-nowrap truncate">TKT-CZLRLXQJMSDYR7</div>
-                                    <div class="text-[3.6px] text-gray-500 uppercase font-bold mt-[1px]">DEPARTMENT</div>
-                                    <div class="text-[4.2px] font-bold text-gray-800 whitespace-nowrap truncate">Management studies</div>
-                                </div>
-                                <div class="col-span-3 min-w-0">
-                                    <div class="text-[3.6px] text-gray-500 uppercase font-bold">CONTACT</div>
-                                    <div class="font-mono-code text-[4.3px] font-bold text-gray-900 whitespace-nowrap">7006775696</div>
-                                </div>
-                            </div>
-
-                            <!-- Bottom Row: Signatory Line + Circular Red Stamp -->
-                            <div class="flex items-end justify-between pt-[1px] leading-none">
-                                <div>
-                                    <div class="w-16 border-t border-gray-500 mb-[1.5px]"></div>
-                                    <div class="text-[3.6px] font-bold text-gray-600 uppercase tracking-wider whitespace-nowrap">
-                                        PRINCIPAL / AUTHORIZED SIGNATORY
-                                    </div>
-                                </div>
-                                <!-- Small Circular Red Stamp -->
-                                <div class="w-4 h-4 rounded-full border border-rose-700/75 flex items-center justify-center text-center rotate-[-10deg] flex-shrink-0">
-                                    <span class="text-[2.6px] font-black text-rose-800/85 leading-[1.05] uppercase">TAKEOVER<br>EVENT 2026</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Right ~24% Light Lavender Stub -->
-                        <div class="w-[24%] ticket-stub-bg px-1.5 py-1.5 flex flex-col items-center justify-between text-center overflow-hidden">
-                            <div class="text-[4px] font-extrabold text-gray-600 tracking-wider uppercase whitespace-nowrap leading-none">
-                                VERIFICATION QR
-                            </div>
-
-                            <!-- Crisp Square QR Code in White Rounded Frame -->
-                            <div class="bg-white p-[3px] rounded-[3px] shadow-2xs w-11 h-11 flex items-center justify-center flex-shrink-0 my-0.5">
-                                <svg viewBox="0 0 29 29" class="w-full h-full" shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg">
-                                    <rect width="29" height="29" fill="#FFFFFF"/>
-                                    <!-- Top-Left Finder Pattern -->
-                                    <path d="M2 2h7v7H2V2zm1 1v5h5V3H3zm1 1h3v3H4V4z" fill="#111111"/>
-                                    <!-- Top-Right Finder Pattern -->
-                                    <path d="M20 2h7v7h-7V2zm1 1v5h5V3h-5zm1 1h3v3h-3V4z" fill="#111111"/>
-                                    <!-- Bottom-Left Finder Pattern -->
-                                    <path d="M2 20h7v7H2v-7zm1 1v5h5v-5H3zm1 1h3v3H4v-3z" fill="#111111"/>
-                                    <!-- Encoded Data Modules for TKV26-CRPGPY -->
-                                    <path d="M11 2h2v1h-2V2zm4 0h1v2h-1V2zm2 1h2v1h-2V3zm-6 2h1v3h-1V5zm3 0h2v2h-2V5zm4 1h1v2h-1V6zM10 8h2v1h-2V8zm4 0h3v1h-3V8zM2 11h1v2H2v-2zm3 0h2v1H5v-1zm4 0h1v3H9v-3zm3 0h2v2h-2v-2zm4 0h1v1h-1v-1zm3 0h2v2h-2v-2zm4 0h2v1h-2v-1zm2 2h2v2h-2v-2zM3 14h2v2H3v-2zm4 0h1v2H7v-2zm4 1h3v1h-3v-1zm5 0h2v3h-2v-3zm4 1h1v2h-1v-2zM2 17h2v1H2v-1zm4 0h2v2H6v-2zm4 0h1v2h-1v-2zm3 1h2v1h-2v-1zm9 0h2v2h-2v-2zm3 1h2v1h-2v-1zM11 20h2v2h-2v-2zm4 0h1v3h-1v-3zm3 0h3v1h-3v-1zm4 1h2v2h-2v-2zm-9 2h1v2h-1v-2zm4 0h2v1h-2v-1zm4 1h1v3h-1v-3zm3 0h3v2h-3v-2zM11 25h3v2h-3v-2zm5 1h2v1h-2v-1z" fill="#111111"/>
-                                </svg>
-                            </div>
-
-                            <div class="leading-none">
-                                <div class="text-[5.8px] font-black text-gray-900 tracking-tight uppercase whitespace-nowrap">
-                                    ADMIT ONE
-                                </div>
-                                <div class="text-[3.6px] font-bold text-gray-500 uppercase mt-[1.5px] whitespace-nowrap">
-                                    VERIFICATION CODE
-                                </div>
-                                <div class="font-mono-code text-[4.8px] font-bold text-gray-900 tracking-tight leading-tight whitespace-nowrap mt-[0.5px]">
-                                    TKV26-CRPGPY
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Bottom Filmstrip Perforations -->
-                    <div class="filmstrip-holes mt-[4px]" aria-hidden="true">
-                        <div class="filmstrip-hole"></div><div class="filmstrip-hole"></div><div class="filmstrip-hole"></div><div class="filmstrip-hole"></div>
-                        <div class="filmstrip-hole"></div><div class="filmstrip-hole"></div><div class="filmstrip-hole"></div><div class="filmstrip-hole"></div>
-                        <div class="filmstrip-hole"></div><div class="filmstrip-hole"></div><div class="filmstrip-hole"></div><div class="filmstrip-hole"></div>
-                        <div class="filmstrip-hole"></div><div class="filmstrip-hole"></div><div class="filmstrip-hole"></div><div class="filmstrip-hole"></div>
-                        <div class="filmstrip-hole"></div><div class="filmstrip-hole"></div><div class="filmstrip-hole"></div><div class="filmstrip-hole"></div>
-                        <div class="filmstrip-hole"></div><div class="filmstrip-hole"></div><div class="filmstrip-hole"></div><div class="filmstrip-hole"></div>
-                    </div>
+                <!-- Replaced Ticket Card with Provided Ticket Image -->
+                <div id="visualTicketCard" class="rounded-[10px] overflow-hidden border-2 border-[#111111] shadow-md mb-4 select-none bg-[#1B3358]">
+                    <img
+                        id="verifiedTicketImg"
+                        src="Gemini_Generated_Image_x6taanx6taanx6ta.png"
+                        alt="TAKEOVER 2026 Verified Ticket for Abishhek sudan"
+                        class="w-full h-auto block object-cover"
+                    >
                 </div>
 
                 <!-- Emailed Copy Confirmation Box -->
@@ -858,9 +661,11 @@
     </div>
 
     <!-- Hidden Canvas for Generating High-Res Downloadable Ticket PNG -->
-    <canvas id="ticketCanvas" width="1200" height="540" class="hidden"></canvas>
+    <canvas id="ticketCanvas" width="1200" height="675" class="hidden"></canvas>
 
     <script>
+        const TICKET_IMAGE_SRC = 'Gemini_Generated_Image_x6taanx6taanx6ta.png';
+
         // Show Toast Notification
         function showToast(message) {
             const toast = document.getElementById('toastBanner');
@@ -948,7 +753,7 @@
             window.location.href = 'https://takeover2026.in/login';
         }
 
-        // Generate & Download High-Resolution Event Ticket PNG
+        // Download Replaced Ticket Image via Canvas
         function downloadTicketImage() {
             const btn = document.getElementById('downloadBtn');
             const btnSpan = btn.querySelector('span');
@@ -956,238 +761,60 @@
 
             const canvas = document.getElementById('ticketCanvas');
             const ctx = canvas.getContext('2d');
+            const domImg = document.getElementById('verifiedTicketImg');
 
-            // Outer Navy Filmstrip Background
-            ctx.fillStyle = '#1E3A5F';
-            ctx.fillRect(0, 0, 1200, 540);
+            const img = new Image();
+            img.crossOrigin = 'anonymous';
 
-            // Top and Bottom Filmstrip Perforations
-            ctx.fillStyle = '#FFFFFF';
-            for (let x = 20; x < 1180; x += 48) {
-                ctx.fillRect(x, 12, 28, 12);
-                ctx.fillRect(x, 516, 28, 12);
-            }
+            img.onload = function () {
+                canvas.width = img.naturalWidth || 1200;
+                canvas.height = img.naturalHeight || 675;
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
 
-            // Left Cream Body
-            ctx.fillStyle = '#F4EFE4';
-            ctx.fillRect(16, 36, 860, 468);
-
-            // Right Lavender Stub
-            ctx.fillStyle = '#EAE4F2';
-            ctx.fillRect(876, 36, 308, 468);
-
-            // Dashed Divider
-            ctx.strokeStyle = '#9CA3AF';
-            ctx.lineWidth = 2;
-            ctx.setLineDash([8, 8]);
-            ctx.beginPath();
-            ctx.moveTo(876, 36);
-            ctx.lineTo(876, 504);
-            ctx.stroke();
-            ctx.setLineDash([]);
-
-            // Watermark 'D'
-            ctx.fillStyle = 'rgba(30, 58, 95, 0.06)';
-            ctx.font = '900 260px sans-serif';
-            ctx.fillText('D', 650, 270);
-
-            // Top Brand & Entry Pass Pill
-            ctx.fillStyle = '#2563EB';
-            ctx.font = 'italic bold 24px Georgia, serif';
-            ctx.fillText('Take', 48, 78);
-            ctx.fillStyle = '#111827';
-            ctx.font = '900 22px sans-serif';
-            ctx.fillText('OVER', 105, 78);
-            ctx.fillStyle = '#E11D48';
-            ctx.fillText('2026', 170, 78);
-
-            // Entry Pass Badge
-            ctx.fillStyle = '#241B4B';
-            ctx.beginPath();
-            ctx.roundRect(720, 54, 126, 30, 15);
-            ctx.fill();
-            ctx.fillStyle = '#FFFFFF';
-            ctx.font = 'bold 13px sans-serif';
-            ctx.fillText('ENTRY PASS', 742, 74);
-
-            // Crest Emblem
-            ctx.fillStyle = '#FFFFFF';
-            ctx.strokeStyle = '#1E3A5F';
-            ctx.lineWidth = 4;
-            ctx.beginPath();
-            ctx.arc(105, 165, 48, 0, Math.PI * 2);
-            ctx.fill();
-            ctx.stroke();
-            ctx.fillStyle = '#15803D';
-            ctx.font = 'bold 14px sans-serif';
-            ctx.fillText('BGSBU', 80, 170);
-
-            // Main Title Block
-            ctx.fillStyle = '#4B5563';
-            ctx.font = 'bold 14px sans-serif';
-            ctx.fillText('FOR ONE PERSON ONLY', 180, 122);
-
-            ctx.fillStyle = '#241B4B';
-            ctx.font = '900 44px sans-serif';
-            ctx.fillText('TAKEOVER 2026', 180, 168);
-
-            ctx.fillStyle = '#2B1B4D';
-            ctx.beginPath();
-            ctx.roundRect(180, 180, 320, 28, 14);
-            ctx.fill();
-            ctx.fillStyle = '#FFFFFF';
-            ctx.font = 'bold 13px sans-serif';
-            ctx.fillText('LIVE MUSIC · CONCERT NIGHT', 202, 199);
-
-            ctx.fillStyle = '#1F2937';
-            ctx.font = '800 18px sans-serif';
-            ctx.fillText('SUFI NIGHT & CELEBRITY CONCERT', 180, 232);
-            ctx.fillStyle = '#4B5563';
-            ctx.font = '600 15px sans-serif';
-            ctx.fillText('Featuring Masoom Sharma', 180, 254);
-
-            // Horizontal Line
-            ctx.strokeStyle = '#D1D5DB';
-            ctx.lineWidth = 1.5;
-            ctx.beginPath();
-            ctx.moveTo(48, 276);
-            ctx.lineTo(846, 276);
-            ctx.stroke();
-
-            // Attendee & Event Details
-            ctx.fillStyle = '#6B7280';
-            ctx.font = 'bold 12px sans-serif';
-            ctx.fillText('ADMIT ATTENDEE', 48, 304);
-            ctx.fillStyle = '#111827';
-            ctx.font = '900 22px sans-serif';
-            ctx.fillText('Abishek sudan', 48, 330);
-            ctx.fillStyle = '#374151';
-            ctx.font = '600 14px sans-serif';
-            ctx.fillText('BGSBU Students', 48, 350);
-
-            ctx.fillStyle = '#6B7280';
-            ctx.font = 'bold 12px sans-serif';
-            ctx.fillText('DATES', 410, 304);
-            ctx.fillStyle = '#111827';
-            ctx.font = 'bold 15px sans-serif';
-            ctx.fillText('15 December 2026 – 17 December 2026', 410, 324);
-
-            ctx.fillStyle = '#6B7280';
-            ctx.font = 'bold 12px sans-serif';
-            ctx.fillText('VENUE', 410, 352);
-            ctx.fillStyle = '#111827';
-            ctx.font = 'bold 15px sans-serif';
-            ctx.fillText('Baba Ghulam Shah Badshah University (BGSBU), Rajouri', 410, 372);
-
-            // Booking Reference & Ticket ID
-            ctx.fillStyle = '#6B7280';
-            ctx.font = 'bold 11px sans-serif';
-            ctx.fillText('BOOKING REFERENCE', 48, 396);
-            ctx.fillStyle = '#111827';
-            ctx.font = 'bold 14px monospace';
-            ctx.fillText('TKV26-SV6M45', 48, 414);
-
-            ctx.fillStyle = '#6B7280';
-            ctx.font = 'bold 11px sans-serif';
-            ctx.fillText('TICKET ID', 280, 396);
-            ctx.fillStyle = '#111827';
-            ctx.font = 'bold 14px monospace';
-            ctx.fillText('TKT-CZLRLXQJMSDYR7', 280, 414);
-
-            ctx.fillStyle = '#6B7280';
-            ctx.font = 'bold 11px sans-serif';
-            ctx.fillText('CONTACT', 580, 396);
-            ctx.fillStyle = '#111827';
-            ctx.font = 'bold 14px monospace';
-            ctx.fillText('7006775696', 580, 414);
-
-            // Signatory
-            ctx.strokeStyle = '#4B5563';
-            ctx.beginPath();
-            ctx.moveTo(48, 464);
-            ctx.lineTo(260, 464);
-            ctx.stroke();
-            ctx.fillStyle = '#4B5563';
-            ctx.font = 'bold 11px sans-serif';
-            ctx.fillText('PRINCIPAL / AUTHORIZED SIGNATORY', 48, 482);
-
-            // Red Stamp
-            ctx.strokeStyle = '#B91C1C';
-            ctx.lineWidth = 2.5;
-            ctx.beginPath();
-            ctx.arc(780, 456, 30, 0, Math.PI * 2);
-            ctx.stroke();
-            ctx.fillStyle = '#B91C1C';
-            ctx.font = 'bold 9px sans-serif';
-            ctx.fillText('TAKEOVER', 756, 454);
-            ctx.fillText('EVENT 2026', 754, 466);
-
-            // Right Stub QR Box & Text
-            ctx.fillStyle = '#4B5563';
-            ctx.font = 'bold 14px sans-serif';
-            ctx.fillText('VERIFICATION QR', 964, 102);
-
-            ctx.fillStyle = '#FFFFFF';
-            ctx.beginPath();
-            ctx.roundRect(935, 122, 190, 190, 12);
-            ctx.fill();
-
-            // Draw Deterministic QR Pattern on Canvas
-            ctx.fillStyle = '#111111';
-            const qrOriginX = 950;
-            const qrOriginY = 137;
-            const cell = 6.4;
-            const drawFinder = (gx, gy) => {
-                ctx.fillRect(qrOriginX + gx * cell, qrOriginY + gy * cell, 7 * cell, 7 * cell);
-                ctx.fillStyle = '#FFFFFF';
-                ctx.fillRect(qrOriginX + (gx + 1) * cell, qrOriginY + (gy + 1) * cell, 5 * cell, 5 * cell);
-                ctx.fillStyle = '#111111';
-                ctx.fillRect(qrOriginX + (gx + 2) * cell, qrOriginY + (gy + 2) * cell, 3 * cell, 3 * cell);
-            };
-            drawFinder(0, 0);
-            drawFinder(18, 0);
-            drawFinder(0, 18);
-
-            for (let r = 0; r < 25; r++) {
-                for (let c = 0; c < 25; c++) {
-                    if ((r < 8 && c < 8) || (r < 8 && c > 16) || (r > 16 && c < 8)) continue;
-                    if ((r * 7 + c * 13) % 3 === 0 || (r + c) % 4 === 0) {
-                        ctx.fillRect(qrOriginX + c * cell, qrOriginY + r * cell, cell - 0.5, cell - 0.5);
-                    }
+                try {
+                    const link = document.createElement('a');
+                    link.download = 'TAKEOVER-2026-Ticket-TKV26-SV6M45.png';
+                    link.href = canvas.toDataURL('image/png');
+                    document.body.appendChild(link);
+                    link.click();
+                    document.body.removeChild(link);
+                    showToast('Ticket downloaded (TAKEOVER-2026-Ticket-TKV26-SV6M45.png)');
+                } catch (e) {
+                    const fallbackLink = document.createElement('a');
+                    fallbackLink.href = TICKET_IMAGE_SRC;
+                    fallbackLink.download = 'TAKEOVER-2026-Ticket-TKV26-SV6M45.png';
+                    document.body.appendChild(fallbackLink);
+                    fallbackLink.click();
+                    document.body.removeChild(fallbackLink);
+                    showToast('Ticket download started!');
                 }
-            }
 
-            ctx.fillStyle = '#111827';
-            ctx.font = '900 22px sans-serif';
-            ctx.fillText('ADMIT ONE', 966, 355);
+                setTimeout(() => {
+                    btnSpan.textContent = 'Download Ticket';
+                }, 1000);
+            };
 
-            ctx.fillStyle = '#4B5563';
-            ctx.font = 'bold 12px sans-serif';
-            ctx.fillText('VERIFICATION CODE', 964, 386);
+            img.onerror = function () {
+                if (domImg && domImg.complete && domImg.naturalWidth > 0) {
+                    const fallbackLink = document.createElement('a');
+                    fallbackLink.href = TICKET_IMAGE_SRC;
+                    fallbackLink.download = 'TAKEOVER-2026-Ticket-TKV26-SV6M45.png';
+                    document.body.appendChild(fallbackLink);
+                    fallbackLink.click();
+                    document.body.removeChild(fallbackLink);
+                    showToast('Ticket download started!');
+                } else {
+                    showToast('Could not load ticket image file.');
+                }
 
-            ctx.fillStyle = '#111827';
-            ctx.font = 'bold 20px monospace';
-            ctx.fillText('TKV26-', 990, 416);
-            ctx.fillText('CRPGPY', 990, 442);
+                setTimeout(() => {
+                    btnSpan.textContent = 'Download Ticket';
+                }, 1000);
+            };
 
-            // Trigger Download
-            try {
-                const link = document.createElement('a');
-                link.download = 'TAKEOVER-2026-Ticket-TKV26-SV6M45.png';
-                link.href = canvas.toDataURL('image/png');
-                document.body.appendChild(link);
-                link.click();
-                document.body.removeChild(link);
-                showToast('Ticket downloaded (TAKEOVER-2026-Ticket-TKV26-SV6M45.png)');
-            } catch (e) {
-                showToast('Ticket ready! Save from preview.');
-            }
-
-            setTimeout(() => {
-                btnSpan.textContent = 'Download Ticket';
-            }, 1000);
+            img.src = TICKET_IMAGE_SRC;
         }
     </script>
 </body>
 </html>
-```[cite: 1]

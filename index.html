@@ -61,7 +61,7 @@
         .ticket-outer-frame {
             background-color: #1B3358;
             padding: 6px 5px;
-            border-radius: 4px;
+            border-radius: 3px;
             position: relative;
             aspect-ratio: 2.15 / 1;
             display: flex;
@@ -84,15 +84,14 @@
             flex: 1;
             background-color: #FFFFFF;
             border-radius: 0.5px;
-            opacity: 0.95;
+            opacity: 0.94;
         }
 
-        /* Subtle Wave Pattern Background for Ticket */
+        /* Subtle Guilloche / Wave SVG background pattern for ticket */
         .ticket-cream-bg {
             background-color: #F4EFE6;
-            background-image:
-                radial-gradient(circle at 22% 28%, rgba(27, 51, 88, 0.04) 0%, transparent 60%),
-                repeating-linear-gradient(12deg, rgba(168, 156, 134, 0.07) 0px, rgba(168, 156, 134, 0.07) 1px, transparent 1px, transparent 7px);
+            background-image: radial-gradient(circle at 22% 28%, rgba(45, 27, 78, 0.03) 0%, transparent 60%),
+                              repeating-linear-gradient(45deg, rgba(180, 168, 145, 0.05) 0px, rgba(180, 168, 145, 0.05) 1px, transparent 1px, transparent 5px);
         }
 
         .ticket-stub-bg {
@@ -355,35 +354,35 @@
                     </div>
 
                     <!-- Inner Ticket Split Body -->
-                    <div class="flex flex-1 min-h-0 rounded-[2px] overflow-hidden bg-white">
+                    <div class="flex flex-1 min-h-0 rounded-[1.5px] overflow-hidden bg-white">
                         <!-- Left ~76% Cream Main Ticket Body -->
-                        <div class="w-[76%] ticket-cream-bg px-2.5 py-1.5 relative flex flex-col justify-between border-r border-dashed border-[#9CA3AF] overflow-hidden">
+                        <div class="w-[76%] ticket-cream-bg px-2.5 py-1.5 relative flex flex-col justify-between border-r border-dashed border-gray-400 overflow-hidden">
                             <!-- Faint Watermark 'D' on Upper-Right -->
-                            <div class="absolute right-3 top-0 text-[84px] font-black text-[#1B3358]/[0.075] leading-none pointer-events-none select-none">
+                            <div class="absolute right-2 top-0.5 text-[76px] font-black text-[#1B3358]/[0.07] leading-none pointer-events-none select-none">
                                 D
                             </div>
 
-                            <!-- Top Row: Small 'Take OVER2026' Logo + Dark Navy 'ENTRY PASS' Pill -->
-                            <div class="flex items-center justify-between leading-none relative z-10">
+                            <!-- Top Row: Small 'Take OVER2026' Logo + Dark Purple 'ENTRY PASS' Pill -->
+                            <div class="flex items-center justify-between leading-none">
                                 <div class="flex items-center">
-                                    <span class="text-[6.8px] font-bold italic text-blue-600 mr-0.5">Take</span>
-                                    <span class="text-[6.8px] font-black text-gray-900 tracking-tight">OVER</span>
-                                    <span class="text-[6.8px] font-black text-rose-600 tracking-tight">2026</span>
+                                    <span class="text-[6.5px] font-bold italic text-blue-600 mr-0.5">Take</span>
+                                    <span class="text-[6.5px] font-black text-gray-900 tracking-tight">OVER</span>
+                                    <span class="text-[6.5px] font-black text-rose-600 tracking-tight">2026</span>
                                 </div>
-                                <span class="px-1.5 py-[1.5px] rounded-full bg-[#1B3358] text-white text-[4.2px] font-bold tracking-wider uppercase">
+                                <span class="px-1.5 py-[1.5px] rounded-full bg-[#241B4B] text-white text-[4.2px] font-bold tracking-wider uppercase">
                                     ENTRY PASS
                                 </span>
                             </div>
 
                             <!-- Upper-Middle: BGSBU Circular Crest + Event Title Block -->
-                            <div class="flex items-center gap-2 my-[1px] relative z-10">
+                            <div class="flex items-center gap-2 my-[1px]">
                                 <!-- University Crest SVG Emblem -->
                                 <div class="w-7 h-7 flex-shrink-0 flex items-center justify-center">
                                     <svg viewBox="0 0 64 74" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
-                                        <path d="M32 4C18 4 10 12 10 26V44C10 57 32 68 32 68C32 68 54 57 54 44V26C54 12 46 4 32 4Z" fill="#FFFFFF" stroke="#1B3358" stroke-width="3.2"/>
+                                        <path d="M32 4C18 4 10 12 10 26V44C10 57 32 68 32 68C32 68 54 57 54 44V26C54 12 46 4 32 4Z" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="3.2"/>
                                         <path d="M32 9C21 9 15 15 15 26V42C15 52 32 61 32 61C32 61 49 52 49 42V26C49 15 43 9 32 9Z" fill="#E0F2FE" stroke="#15803D" stroke-width="2.2"/>
                                         <circle cx="32" cy="22" r="5" fill="#FACC15"/>
-                                        <path d="M17 42L27 26L34 36L40 28L47 42H17Z" fill="#1B3358"/>
+                                        <path d="M17 42L27 26L34 36L40 28L47 42H17Z" fill="#1E3A5F"/>
                                         <rect x="27" y="38" width="10" height="14" rx="1" fill="#FFFFFF" stroke="#111" stroke-width="1.3"/>
                                         <path d="M12 52C20 58 44 58 52 52" stroke="#16A34A" stroke-width="4.5" stroke-linecap="round"/>
                                     </svg>
@@ -393,10 +392,10 @@
                                     <div class="text-[4.2px] font-bold tracking-widest text-gray-600 uppercase mb-[1px]">
                                         FOR ONE PERSON ONLY
                                     </div>
-                                    <div class="text-[11.2px] font-black text-[#1B3358] leading-none tracking-tight">
+                                    <div class="text-[11px] font-black text-[#241B4B] leading-none tracking-tight">
                                         TAKEOVER 2026
                                     </div>
-                                    <div class="inline-block px-1.5 py-[1.5px] rounded-full bg-[#1B3358] text-white text-[4px] font-bold tracking-wider uppercase my-[1.5px]">
+                                    <div class="inline-block px-1.5 py-[1.5px] rounded-full bg-[#2B1B4D] text-white text-[4px] font-bold tracking-wider uppercase my-[1.5px]">
                                         LIVE MUSIC • CONCERT NIGHT
                                     </div>
                                     <div class="text-[4.8px] font-extrabold text-gray-800 uppercase leading-none whitespace-nowrap">
@@ -409,16 +408,16 @@
                             </div>
 
                             <!-- Middle Row: Admit Attendee + Dates & Venue -->
-                            <div class="grid grid-cols-12 gap-1 pt-[2px] border-t border-gray-300/80 leading-[1.15] relative z-10">
+                            <div class="grid grid-cols-12 gap-1 pt-[2px] border-t border-gray-300/80 leading-[1.15]">
                                 <div class="col-span-5 min-w-0">
                                     <div class="text-[3.8px] font-bold text-gray-500 uppercase">ADMIT ATTENDEE</div>
-                                    <div class="text-[6.2px] font-black text-gray-900 whitespace-nowrap truncate">Abishek sudan</div>
+                                    <div class="text-[6px] font-black text-gray-900 whitespace-nowrap truncate">Abishek sudan</div>
                                     <div class="text-[4.2px] font-semibold text-gray-600 whitespace-nowrap">BGSBU Students</div>
                                 </div>
                                 <div class="col-span-7 min-w-0">
                                     <div class="mb-[1.5px]">
                                         <div class="text-[3.8px] font-bold text-gray-500 uppercase">DATES</div>
-                                        <div class="text-[4.5px] font-bold text-gray-900 whitespace-nowrap">15 December 2026 – 17 December 2026</div>
+                                        <div class="text-[4.5px] font-bold text-gray-900 whitespace-nowrap">15 December 2026 - 17 December 2026</div>
                                     </div>
                                     <div>
                                         <div class="text-[3.8px] font-bold text-gray-500 uppercase">VENUE</div>
@@ -428,7 +427,7 @@
                             </div>
 
                             <!-- Lower Row: 3 Compact Columns (Booking Ref/Institution, Ticket ID/Department, Contact) -->
-                            <div class="grid grid-cols-12 gap-1 pt-[2px] border-t border-gray-300/70 leading-[1.12] relative z-10">
+                            <div class="grid grid-cols-12 gap-1 pt-[2px] border-t border-gray-300/70 leading-[1.12]">
                                 <div class="col-span-5 min-w-0">
                                     <div class="text-[3.6px] text-gray-500 uppercase font-bold">BOOKING REFERENCE</div>
                                     <div class="font-mono-code text-[4.3px] font-bold text-gray-900 whitespace-nowrap">TKV26-SV6M45</div>
@@ -448,7 +447,7 @@
                             </div>
 
                             <!-- Bottom Row: Signatory Line + Circular Red Stamp -->
-                            <div class="flex items-end justify-between pt-[1px] leading-none relative z-10">
+                            <div class="flex items-end justify-between pt-[1px] leading-none">
                                 <div>
                                     <div class="w-16 border-t border-gray-500 mb-[1.5px]"></div>
                                     <div class="text-[3.6px] font-bold text-gray-600 uppercase tracking-wider whitespace-nowrap">
@@ -456,7 +455,7 @@
                                     </div>
                                 </div>
                                 <!-- Small Circular Red Stamp -->
-                                <div class="w-4 h-4 rounded-full border border-rose-700/75 flex items-center justify-center text-center rotate-[-12deg] flex-shrink-0">
+                                <div class="w-4 h-4 rounded-full border border-rose-700/75 flex items-center justify-center text-center rotate-[-10deg] flex-shrink-0">
                                     <span class="text-[2.6px] font-black text-rose-800/85 leading-[1.05] uppercase">TAKEOVER<br>EVENT 2026</span>
                                 </div>
                             </div>
@@ -859,7 +858,7 @@
     </div>
 
     <!-- Hidden Canvas for Generating High-Res Downloadable Ticket PNG -->
-    <canvas id="ticketCanvas" width="1400" height="650" class="hidden"></canvas>
+    <canvas id="ticketCanvas" width="1200" height="540" class="hidden"></canvas>
 
     <script>
         // Show Toast Notification
@@ -949,12 +948,6 @@
             window.location.href = 'https://takeover2026.in/login';
         }
 
-        // Helper for rounded canvas rectangles
-        function drawRoundedRect(ctx, x, y, width, height, radius) {
-            ctx.beginPath();
-            ctx.roundRect(x, y, width, height, radius);
-        }
-
         // Generate & Download High-Resolution Event Ticket PNG
         function downloadTicketImage() {
             const btn = document.getElementById('downloadBtn');
@@ -963,411 +956,229 @@
 
             const canvas = document.getElementById('ticketCanvas');
             const ctx = canvas.getContext('2d');
-            const W = canvas.width;
-            const H = canvas.height;
 
-            // Outer Navy Filmstrip Frame
-            ctx.fillStyle = '#1B3358';
-            ctx.fillRect(0, 0, W, H);
+            // Outer Navy Filmstrip Background
+            ctx.fillStyle = '#1E3A5F';
+            ctx.fillRect(0, 0, 1200, 540);
 
-            // Top & Bottom Filmstrip Perforations
+            // Top and Bottom Filmstrip Perforations
             ctx.fillStyle = '#FFFFFF';
-            const holeW = 34;
-            const holeH = 14;
-            const holeGap = 20;
-            for (let x = 24; x < W - holeW - 16; x += (holeW + holeGap)) {
-                drawRoundedRect(ctx, x, 13, holeW, holeH, 2);
-                ctx.fill();
-                drawRoundedRect(ctx, x, H - 13 - holeH, holeW, holeH, 2);
-                ctx.fill();
+            for (let x = 20; x < 1180; x += 48) {
+                ctx.fillRect(x, 12, 28, 12);
+                ctx.fillRect(x, 516, 28, 12);
             }
 
-            // Inner Ticket Dimensions
-            const innerX = 20;
-            const innerY = 40;
-            const innerW = W - 40;
-            const innerH = H - 80;
-            const stubW = Math.round(innerW * 0.24);
-            const mainW = innerW - stubW;
-            const stubX = innerX + mainW;
-
-            // Left Cream Main Body
-            ctx.fillStyle = '#F4EFE6';
-            ctx.fillRect(innerX, innerY, mainW, innerH);
-
-            // Subtle Wave Lines on Cream Body
-            ctx.strokeStyle = 'rgba(155, 142, 118, 0.14)';
-            ctx.lineWidth = 1.5;
-            for (let offset = -120; offset < innerH + 120; offset += 24) {
-                ctx.beginPath();
-                ctx.moveTo(innerX, innerY + offset);
-                ctx.bezierCurveTo(
-                    innerX + mainW * 0.33, innerY + offset - 35,
-                    innerX + mainW * 0.66, innerY + offset + 35,
-                    stubX, innerY + offset - 10
-                );
-                ctx.stroke();
-            }
-
-            // Faint Watermark 'D' on Upper-Right of Main Body
-            ctx.fillStyle = 'rgba(27, 51, 88, 0.07)';
-            ctx.font = '900 320px "Plus Jakarta Sans", "Inter", sans-serif';
-            ctx.fillText('D', stubX - 205, innerY + 265);
+            // Left Cream Body
+            ctx.fillStyle = '#F4EFE4';
+            ctx.fillRect(16, 36, 860, 468);
 
             // Right Lavender Stub
-            ctx.fillStyle = '#E6E0F0';
-            ctx.fillRect(stubX, innerY, stubW, innerH);
+            ctx.fillStyle = '#EAE4F2';
+            ctx.fillRect(876, 36, 308, 468);
 
-            // Vertical Dashed Perforation Line
+            // Dashed Divider
             ctx.strokeStyle = '#9CA3AF';
-            ctx.lineWidth = 2.5;
-            ctx.setLineDash([9, 8]);
+            ctx.lineWidth = 2;
+            ctx.setLineDash([8, 8]);
             ctx.beginPath();
-            ctx.moveTo(stubX, innerY + 6);
-            ctx.lineTo(stubX, innerY + innerH - 6);
+            ctx.moveTo(876, 36);
+            ctx.lineTo(876, 504);
             ctx.stroke();
             ctx.setLineDash([]);
 
-            // Top Brand Logo ('Take OVER2026' + curved arrow + red grid + underline)
-            const logoX = innerX + 36;
-            const logoY = innerY + 56;
+            // Watermark 'D'
+            ctx.fillStyle = 'rgba(30, 58, 95, 0.06)';
+            ctx.font = '900 260px sans-serif';
+            ctx.fillText('D', 650, 270);
 
-            // Curved Blue Arrow
-            ctx.strokeStyle = '#3B82F6';
-            ctx.lineWidth = 3;
-            ctx.lineCap = 'round';
-            ctx.beginPath();
-            ctx.moveTo(logoX + 6, logoY - 24);
-            ctx.quadraticCurveTo(logoX + 42, logoY - 40, logoX + 76, logoY - 24);
-            ctx.stroke();
-            ctx.beginPath();
-            ctx.moveTo(logoX + 69, logoY - 31);
-            ctx.lineTo(logoX + 77, logoY - 23.5);
-            ctx.lineTo(logoX + 67, logoY - 20);
-            ctx.stroke();
-
+            // Top Brand & Entry Pass Pill
             ctx.fillStyle = '#2563EB';
-            ctx.font = 'italic bold 32px Georgia, "Times New Roman", serif';
-            ctx.fillText('Take', logoX, logoY);
-
-            ctx.fillStyle = '#18181B';
-            ctx.font = '900 28px "Plus Jakarta Sans", "Inter", sans-serif';
-            ctx.fillText('OVER', logoX + 74, logoY);
-
+            ctx.font = 'italic bold 24px Georgia, serif';
+            ctx.fillText('Take', 48, 78);
+            ctx.fillStyle = '#111827';
+            ctx.font = '900 22px sans-serif';
+            ctx.fillText('OVER', 105, 78);
             ctx.fillStyle = '#E11D48';
-            ctx.fillText('2026', logoX + 150, logoY);
+            ctx.fillText('2026', 170, 78);
 
-            // Small Red Grid Squares
-            const gridX = logoX + 220;
-            const gridY = logoY - 32;
-            const sq = 6;
-            const gap = 2;
-            ctx.fillStyle = '#FB7185'; ctx.fillRect(gridX, gridY, sq, sq);
-            ctx.fillStyle = '#F43F5E'; ctx.fillRect(gridX + sq + gap, gridY, sq, sq);
-            ctx.fillStyle = '#E11D48'; ctx.fillRect(gridX + (sq + gap) * 2, gridY, sq, sq);
-            ctx.fillStyle = '#FDA4AF'; ctx.fillRect(gridX + sq + gap, gridY + sq + gap, sq, sq);
-            ctx.fillStyle = '#FB7185'; ctx.fillRect(gridX + (sq + gap) * 2, gridY + sq + gap, sq, sq);
-
-            // Curved Red Underline
-            ctx.strokeStyle = '#E11D48';
-            ctx.lineWidth = 3;
+            // Entry Pass Badge
+            ctx.fillStyle = '#241B4B';
             ctx.beginPath();
-            ctx.moveTo(logoX + 74, logoY + 11);
-            ctx.quadraticCurveTo(logoX + 152, logoY + 18, logoX + 228, logoY + 9);
-            ctx.stroke();
-
-            // 'ENTRY PASS' Pill Badge on Top Right
-            const pillW = 148;
-            const pillH = 34;
-            const pillX = stubX - pillW - 34;
-            const pillY = innerY + 26;
-            ctx.fillStyle = '#1B3358';
-            drawRoundedRect(ctx, pillX, pillY, pillW, pillH, 17);
+            ctx.roundRect(720, 54, 126, 30, 15);
             ctx.fill();
             ctx.fillStyle = '#FFFFFF';
-            ctx.font = 'bold 14px "Plus Jakarta Sans", "Inter", sans-serif';
-            ctx.textAlign = 'center';
-            ctx.fillText('ENTRY PASS', pillX + pillW / 2, pillY + 22);
-            ctx.textAlign = 'left';
+            ctx.font = 'bold 13px sans-serif';
+            ctx.fillText('ENTRY PASS', 742, 74);
 
-            // University Crest Shield on Left
-            const crestCx = innerX + 86;
-            const crestCy = innerY + 178;
-            ctx.save();
-            ctx.translate(crestCx, crestCy);
+            // Crest Emblem
             ctx.fillStyle = '#FFFFFF';
-            ctx.strokeStyle = '#1B3358';
-            ctx.lineWidth = 5;
+            ctx.strokeStyle = '#1E3A5F';
+            ctx.lineWidth = 4;
             ctx.beginPath();
-            ctx.moveTo(0, -56);
-            ctx.bezierCurveTo(32, -56, 46, -40, 46, -12);
-            ctx.lineTo(46, 18);
-            ctx.bezierCurveTo(46, 42, 0, 58, 0, 58);
-            ctx.bezierCurveTo(0, 58, -46, 42, -46, 18);
-            ctx.lineTo(-46, -12);
-            ctx.bezierCurveTo(-46, -40, -32, -56, 0, -56);
-            ctx.closePath();
+            ctx.arc(105, 165, 48, 0, Math.PI * 2);
             ctx.fill();
             ctx.stroke();
+            ctx.fillStyle = '#15803D';
+            ctx.font = 'bold 14px sans-serif';
+            ctx.fillText('BGSBU', 80, 170);
 
-            ctx.fillStyle = '#E0F2FE';
-            ctx.strokeStyle = '#15803D';
-            ctx.lineWidth = 3;
-            ctx.beginPath();
-            ctx.arc(0, -4, 34, 0, Math.PI * 2);
-            ctx.fill();
-            ctx.stroke();
-
-            // Sun & Peaks inside Crest
-            ctx.fillStyle = '#FACC15';
-            ctx.beginPath();
-            ctx.arc(0, -20, 8, 0, Math.PI * 2);
-            ctx.fill();
-
-            ctx.fillStyle = '#1B3358';
-            ctx.beginPath();
-            ctx.moveTo(-26, 12);
-            ctx.lineTo(-10, -10);
-            ctx.lineTo(2, 4);
-            ctx.lineTo(12, -8);
-            ctx.lineTo(26, 12);
-            ctx.closePath();
-            ctx.fill();
-
-            // Green Bottom Band
-            ctx.strokeStyle = '#16A34A';
-            ctx.lineWidth = 8;
-            ctx.lineCap = 'round';
-            ctx.beginPath();
-            ctx.moveTo(-40, 34);
-            ctx.quadraticCurveTo(0, 50, 40, 34);
-            ctx.stroke();
-            ctx.restore();
-
-            // Main Event Title Block
-            const titleX = innerX + 162;
+            // Main Title Block
             ctx.fillStyle = '#4B5563';
-            ctx.font = 'bold 15px "Plus Jakarta Sans", "Inter", sans-serif';
-            ctx.fillText('FOR ONE PERSON ONLY', titleX, innerY + 114);
+            ctx.font = 'bold 14px sans-serif';
+            ctx.fillText('FOR ONE PERSON ONLY', 180, 122);
 
-            ctx.fillStyle = '#1B3358';
-            ctx.font = '900 50px "Plus Jakarta Sans", "Inter", sans-serif';
-            ctx.fillText('TAKEOVER 2026', titleX, innerY + 166);
+            ctx.fillStyle = '#241B4B';
+            ctx.font = '900 44px sans-serif';
+            ctx.fillText('TAKEOVER 2026', 180, 168);
 
-            // 'LIVE MUSIC · CONCERT NIGHT' Dark Pill
-            ctx.fillStyle = '#1B3358';
-            drawRoundedRect(ctx, titleX, innerY + 179, 360, 32, 16);
+            ctx.fillStyle = '#2B1B4D';
+            ctx.beginPath();
+            ctx.roundRect(180, 180, 320, 28, 14);
             ctx.fill();
             ctx.fillStyle = '#FFFFFF';
-            ctx.font = 'bold 14px "Plus Jakarta Sans", "Inter", sans-serif';
-            ctx.fillText('LIVE MUSIC · CONCERT NIGHT', titleX + 22, innerY + 200);
+            ctx.font = 'bold 13px sans-serif';
+            ctx.fillText('LIVE MUSIC · CONCERT NIGHT', 202, 199);
 
             ctx.fillStyle = '#1F2937';
-            ctx.font = '800 20px "Plus Jakarta Sans", "Inter", sans-serif';
-            ctx.fillText('SUFI NIGHT & CELEBRITY CONCERT', titleX, innerY + 236);
-
+            ctx.font = '800 18px sans-serif';
+            ctx.fillText('SUFI NIGHT & CELEBRITY CONCERT', 180, 232);
             ctx.fillStyle = '#4B5563';
-            ctx.font = '600 17px "Plus Jakarta Sans", "Inter", sans-serif';
-            ctx.fillText('Featuring Masoom Sharma', titleX, innerY + 260);
+            ctx.font = '600 15px sans-serif';
+            ctx.fillText('Featuring Masoom Sharma', 180, 254);
 
-            // Divider 1
-            ctx.strokeStyle = '#D1D5DB';
-            ctx.lineWidth = 1.8;
-            ctx.beginPath();
-            ctx.moveTo(innerX + 36, innerY + 286);
-            ctx.lineTo(stubX - 34, innerY + 286);
-            ctx.stroke();
-
-            // Middle Row: Attendee + Dates & Venue
-            const midY = innerY + 318;
-            ctx.fillStyle = '#6B7280';
-            ctx.font = 'bold 13px "Plus Jakarta Sans", "Inter", sans-serif';
-            ctx.fillText('ADMIT ATTENDEE', innerX + 36, midY);
-
-            ctx.fillStyle = '#111827';
-            ctx.font = '900 28px "Plus Jakarta Sans", "Inter", sans-serif';
-            ctx.fillText('Abishek sudan', innerX + 36, midY + 32);
-
-            ctx.fillStyle = '#374151';
-            ctx.font = '600 17px "Plus Jakarta Sans", "Inter", sans-serif';
-            ctx.fillText('BGSBU Students', innerX + 36, midY + 56);
-
-            const col2X = innerX + 430;
-            ctx.fillStyle = '#6B7280';
-            ctx.font = 'bold 13px "Plus Jakarta Sans", "Inter", sans-serif';
-            ctx.fillText('DATES', col2X, midY);
-
-            ctx.fillStyle = '#111827';
-            ctx.font = '800 18px "Plus Jakarta Sans", "Inter", sans-serif';
-            ctx.fillText('15 December 2026 – 17 December 2026', col2X, midY + 23);
-
-            ctx.fillStyle = '#6B7280';
-            ctx.font = 'bold 13px "Plus Jakarta Sans", "Inter", sans-serif';
-            ctx.fillText('VENUE', col2X, midY + 48);
-
-            ctx.fillStyle = '#111827';
-            ctx.font = '800 18px "Plus Jakarta Sans", "Inter", sans-serif';
-            ctx.fillText('Baba Ghulam Shah Badshah University (BGSBU), Rajouri', col2X, midY + 71);
-
-            // Divider 2
+            // Horizontal Line
             ctx.strokeStyle = '#D1D5DB';
             ctx.lineWidth = 1.5;
             ctx.beginPath();
-            ctx.moveTo(innerX + 36, innerY + 406);
-            ctx.lineTo(stubX - 34, innerY + 406);
+            ctx.moveTo(48, 276);
+            ctx.lineTo(846, 276);
             ctx.stroke();
 
-            // Lower Metadata Grid
-            const lowY = innerY + 434;
+            // Attendee & Event Details
             ctx.fillStyle = '#6B7280';
-            ctx.font = 'bold 12px "Plus Jakarta Sans", "Inter", sans-serif';
-            ctx.fillText('BOOKING REFERENCE', innerX + 36, lowY);
+            ctx.font = 'bold 12px sans-serif';
+            ctx.fillText('ADMIT ATTENDEE', 48, 304);
             ctx.fillStyle = '#111827';
-            ctx.font = 'bold 17px "Space Mono", monospace';
-            ctx.fillText('TKV26-SV6M45', innerX + 36, lowY + 22);
-
-            ctx.fillStyle = '#6B7280';
-            ctx.font = 'bold 12px "Plus Jakarta Sans", "Inter", sans-serif';
-            ctx.fillText('INSTITUTION', innerX + 36, lowY + 52);
-            ctx.fillStyle = '#1F2937';
-            ctx.font = '700 15px "Plus Jakarta Sans", "Inter", sans-serif';
-            ctx.fillText('Baba Ghulam Shah Badshah University', innerX + 36, lowY + 72);
-            ctx.fillText('(BGSBU)', innerX + 36, lowY + 90);
-
-            ctx.fillStyle = '#6B7280';
-            ctx.font = 'bold 12px "Plus Jakarta Sans", "Inter", sans-serif';
-            ctx.fillText('TICKET ID', innerX + 320, lowY);
-            ctx.fillStyle = '#111827';
-            ctx.font = 'bold 17px "Space Mono", monospace';
-            ctx.fillText('TKT-CZLRLXQJMSDYR7', innerX + 320, lowY + 22);
-
-            ctx.fillStyle = '#6B7280';
-            ctx.font = 'bold 12px "Plus Jakarta Sans", "Inter", sans-serif';
-            ctx.fillText('DEPARTMENT', innerX + 320, lowY + 52);
-            ctx.fillStyle = '#1F2937';
-            ctx.font = '700 15px "Plus Jakarta Sans", "Inter", sans-serif';
-            ctx.fillText('Management studies', innerX + 320, lowY + 72);
-
-            ctx.fillStyle = '#6B7280';
-            ctx.font = 'bold 12px "Plus Jakarta Sans", "Inter", sans-serif';
-            ctx.fillText('CONTACT', innerX + 630, lowY);
-            ctx.fillStyle = '#111827';
-            ctx.font = 'bold 17px "Space Mono", monospace';
-            ctx.fillText('7006775696', innerX + 630, lowY + 22);
-
-            // Signatory Line
-            const sigY = innerY + innerH - 36;
-            ctx.strokeStyle = '#6B7280';
-            ctx.lineWidth = 1.5;
-            ctx.beginPath();
-            ctx.moveTo(innerX + 36, sigY - 16);
-            ctx.lineTo(innerX + 300, sigY - 16);
-            ctx.stroke();
-
+            ctx.font = '900 22px sans-serif';
+            ctx.fillText('Abishek sudan', 48, 330);
             ctx.fillStyle = '#374151';
-            ctx.font = 'bold 13px "Plus Jakarta Sans", "Inter", sans-serif';
-            ctx.fillText('PRINCIPAL / AUTHORIZED SIGNATORY', innerX + 36, sigY + 4);
+            ctx.font = '600 14px sans-serif';
+            ctx.fillText('BGSBU Students', 48, 350);
 
-            // Circular Red Stamp
-            const stampX = stubX - 88;
-            const stampY = innerY + innerH - 64;
-            ctx.save();
-            ctx.translate(stampX, stampY);
-            ctx.rotate(-0.18);
+            ctx.fillStyle = '#6B7280';
+            ctx.font = 'bold 12px sans-serif';
+            ctx.fillText('DATES', 410, 304);
+            ctx.fillStyle = '#111827';
+            ctx.font = 'bold 15px sans-serif';
+            ctx.fillText('15 December 2026 – 17 December 2026', 410, 324);
+
+            ctx.fillStyle = '#6B7280';
+            ctx.font = 'bold 12px sans-serif';
+            ctx.fillText('VENUE', 410, 352);
+            ctx.fillStyle = '#111827';
+            ctx.font = 'bold 15px sans-serif';
+            ctx.fillText('Baba Ghulam Shah Badshah University (BGSBU), Rajouri', 410, 372);
+
+            // Booking Reference & Ticket ID
+            ctx.fillStyle = '#6B7280';
+            ctx.font = 'bold 11px sans-serif';
+            ctx.fillText('BOOKING REFERENCE', 48, 396);
+            ctx.fillStyle = '#111827';
+            ctx.font = 'bold 14px monospace';
+            ctx.fillText('TKV26-SV6M45', 48, 414);
+
+            ctx.fillStyle = '#6B7280';
+            ctx.font = 'bold 11px sans-serif';
+            ctx.fillText('TICKET ID', 280, 396);
+            ctx.fillStyle = '#111827';
+            ctx.font = 'bold 14px monospace';
+            ctx.fillText('TKT-CZLRLXQJMSDYR7', 280, 414);
+
+            ctx.fillStyle = '#6B7280';
+            ctx.font = 'bold 11px sans-serif';
+            ctx.fillText('CONTACT', 580, 396);
+            ctx.fillStyle = '#111827';
+            ctx.font = 'bold 14px monospace';
+            ctx.fillText('7006775696', 580, 414);
+
+            // Signatory
+            ctx.strokeStyle = '#4B5563';
+            ctx.beginPath();
+            ctx.moveTo(48, 464);
+            ctx.lineTo(260, 464);
+            ctx.stroke();
+            ctx.fillStyle = '#4B5563';
+            ctx.font = 'bold 11px sans-serif';
+            ctx.fillText('PRINCIPAL / AUTHORIZED SIGNATORY', 48, 482);
+
+            // Red Stamp
             ctx.strokeStyle = '#B91C1C';
             ctx.lineWidth = 2.5;
             ctx.beginPath();
-            ctx.arc(0, 0, 38, 0, Math.PI * 2);
-            ctx.stroke();
-            ctx.beginPath();
-            ctx.arc(0, 0, 33, 0, Math.PI * 2);
+            ctx.arc(780, 456, 30, 0, Math.PI * 2);
             ctx.stroke();
             ctx.fillStyle = '#B91C1C';
-            ctx.font = '900 10px "Plus Jakarta Sans", "Inter", sans-serif';
-            ctx.textAlign = 'center';
-            ctx.fillText('TAKEOVER', 0, -6);
-            ctx.fillText('EVENT', 0, 6);
-            ctx.fillText('2026', 0, 18);
-            ctx.restore();
+            ctx.font = 'bold 9px sans-serif';
+            ctx.fillText('TAKEOVER', 756, 454);
+            ctx.fillText('EVENT 2026', 754, 466);
 
-            // Right Stub Content
-            const stubCenterX = stubX + stubW / 2;
+            // Right Stub QR Box & Text
             ctx.fillStyle = '#4B5563';
-            ctx.font = 'bold 15px "Plus Jakarta Sans", "Inter", sans-serif';
-            ctx.textAlign = 'center';
-            ctx.fillText('VERIFICATION QR', stubCenterX, innerY + 74);
+            ctx.font = 'bold 14px sans-serif';
+            ctx.fillText('VERIFICATION QR', 964, 102);
 
-            // QR Card Background
-            const qrBoxSize = 216;
-            const qrBoxX = stubCenterX - qrBoxSize / 2;
-            const qrBoxY = innerY + 100;
             ctx.fillStyle = '#FFFFFF';
-            drawRoundedRect(ctx, qrBoxX, qrBoxY, qrBoxSize, qrBoxSize, 14);
+            ctx.beginPath();
+            ctx.roundRect(935, 122, 190, 190, 12);
             ctx.fill();
 
-            // Draw Deterministic QR Pattern
+            // Draw Deterministic QR Pattern on Canvas
             ctx.fillStyle = '#111111';
-            const qrPad = 18;
-            const qrGrid = 25;
-            const cellSize = (qrBoxSize - qrPad * 2) / qrGrid;
-            const qrStartX = qrBoxX + qrPad;
-            const qrStartY = qrBoxY + qrPad;
-
-            function drawQrFinder(gx, gy) {
-                ctx.fillStyle = '#111111';
-                ctx.fillRect(qrStartX + gx * cellSize, qrStartY + gy * cellSize, 7 * cellSize, 7 * cellSize);
+            const qrOriginX = 950;
+            const qrOriginY = 137;
+            const cell = 6.4;
+            const drawFinder = (gx, gy) => {
+                ctx.fillRect(qrOriginX + gx * cell, qrOriginY + gy * cell, 7 * cell, 7 * cell);
                 ctx.fillStyle = '#FFFFFF';
-                ctx.fillRect(qrStartX + (gx + 1) * cellSize, qrStartY + (gy + 1) * cellSize, 5 * cellSize, 5 * cellSize);
+                ctx.fillRect(qrOriginX + (gx + 1) * cell, qrOriginY + (gy + 1) * cell, 5 * cell, 5 * cell);
                 ctx.fillStyle = '#111111';
-                ctx.fillRect(qrStartX + (gx + 2) * cellSize, qrStartY + (gy + 2) * cellSize, 3 * cellSize, 3 * cellSize);
-            }
+                ctx.fillRect(qrOriginX + (gx + 2) * cell, qrOriginY + (gy + 2) * cell, 3 * cell, 3 * cell);
+            };
+            drawFinder(0, 0);
+            drawFinder(18, 0);
+            drawFinder(0, 18);
 
-            drawQrFinder(0, 0);
-            drawQrFinder(qrGrid - 7, 0);
-            drawQrFinder(0, qrGrid - 7);
-
-            for (let r = 0; r < qrGrid; r++) {
-                for (let c = 0; c < qrGrid; c++) {
-                    const inTopLeft = r < 8 && c < 8;
-                    const inTopRight = r < 8 && c >= qrGrid - 8;
-                    const inBottomLeft = r >= qrGrid - 8 && c < 8;
-                    if (inTopLeft || inTopRight || inBottomLeft) continue;
-
-                    const hash = (r * 13 + c * 29 + (r ^ c) * 7) % 11;
-                    if (hash < 5) {
-                        ctx.fillStyle = '#111111';
-                        ctx.fillRect(
-                            qrStartX + c * cellSize,
-                            qrStartY + r * cellSize,
-                            Math.ceil(cellSize),
-                            Math.ceil(cellSize)
-                        );
+            for (let r = 0; r < 25; r++) {
+                for (let c = 0; c < 25; c++) {
+                    if ((r < 8 && c < 8) || (r < 8 && c > 16) || (r > 16 && c < 8)) continue;
+                    if ((r * 7 + c * 13) % 3 === 0 || (r + c) % 4 === 0) {
+                        ctx.fillRect(qrOriginX + c * cell, qrOriginY + r * cell, cell - 0.5, cell - 0.5);
                     }
                 }
             }
 
             ctx.fillStyle = '#111827';
-            ctx.font = '900 24px "Plus Jakarta Sans", "Inter", sans-serif';
-            ctx.fillText('ADMIT ONE', stubCenterX, qrBoxY + qrBoxSize + 52);
+            ctx.font = '900 22px sans-serif';
+            ctx.fillText('ADMIT ONE', 966, 355);
 
-            ctx.fillStyle = '#6B7280';
-            ctx.font = 'bold 13px "Plus Jakarta Sans", "Inter", sans-serif';
-            ctx.fillText('VERIFICATION CODE', stubCenterX, qrBoxY + qrBoxSize + 88);
+            ctx.fillStyle = '#4B5563';
+            ctx.font = 'bold 12px sans-serif';
+            ctx.fillText('VERIFICATION CODE', 964, 386);
 
             ctx.fillStyle = '#111827';
-            ctx.font = 'bold 24px "Space Mono", monospace';
-            ctx.fillText('TKV26-CRPGPY', stubCenterX, qrBoxY + qrBoxSize + 122);
-            ctx.textAlign = 'left';
+            ctx.font = 'bold 20px monospace';
+            ctx.fillText('TKV26-', 990, 416);
+            ctx.fillText('CRPGPY', 990, 442);
 
             // Trigger Download
             try {
                 const link = document.createElement('a');
-                link.download = 'TAKEOVER-2026-Ticket-Abishek-Sudan-TKV26-SV6M45.png';
+                link.download = 'TAKEOVER-2026-Ticket-TKV26-SV6M45.png';
                 link.href = canvas.toDataURL('image/png');
                 document.body.appendChild(link);
                 link.click();
                 document.body.removeChild(link);
-                showToast('Ticket downloaded (TAKEOVER-2026-Ticket-Abishek-Sudan-TKV26-SV6M45.png)');
+                showToast('Ticket downloaded (TAKEOVER-2026-Ticket-TKV26-SV6M45.png)');
             } catch (e) {
                 showToast('Ticket ready! Save from preview.');
             }
@@ -1379,3 +1190,4 @@
     </script>
 </body>
 </html>
+```[cite: 1]

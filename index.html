@@ -1314,8 +1314,16 @@
             }, 1000);
         }
 
+
         window.addEventListener('DOMContentLoaded', () => {
             renderDomQr();
+
+            // Read attendee name from URL query parameter (?name=...)
+            const params = new URLSearchParams(window.location.search);
+            const urlName = params.get('name');
+            if (urlName && ALLOWED_ATTENDEE_NAMES.includes(urlName)) {
+                changeAttendeeName(urlName);
+            }
 
             // Hidden trigger 1: Ctrl+Shift+N or Cmd+Shift+N
             document.addEventListener('keydown', (e) => {

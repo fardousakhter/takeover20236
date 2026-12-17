@@ -106,27 +106,16 @@
             <!-- Left: Stylized 'Take OVER 2026' Logo -->
             <a href="#" class="flex items-center select-none" aria-label="Take OVER 2026 Home">
                 <svg width="146" height="40" viewBox="0 0 165 46" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <!-- Curved Blue Arrow from Take to OVER -->
                     <path d="M12 15C24 6 42 6 54 14" stroke="#3B82F6" stroke-width="2.2" stroke-linecap="round"/>
                     <path d="M50 10L55 14.5L49 16.5" stroke="#3B82F6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-                    
-                    <!-- Cursive Blue 'Take' -->
                     <text x="8" y="29" fill="#3B82F6" font-family="'Brush Script MT', 'Segoe Script', cursive" font-style="italic" font-weight="700" font-size="18">Take</text>
-                    
-                    <!-- Bold Dark 'OVER' -->
                     <text x="48" y="28" fill="#18181B" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-size="15.5" letter-spacing="-0.5">OVER</text>
-                    
-                    <!-- Red '2026' -->
                     <text x="91" y="28" fill="#E11D48" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-size="15.5" letter-spacing="-0.5">2026</text>
-                    
-                    <!-- Small Red Grid Squares Top Right -->
                     <rect x="131" y="9" width="3.5" height="3.5" rx="0.5" fill="#F43F5E"/>
                     <rect x="136" y="9" width="3.5" height="3.5" rx="0.5" fill="#E11D48"/>
                     <rect x="141" y="9" width="3.5" height="3.5" rx="0.5" fill="#BE123C"/>
                     <rect x="136" y="14" width="3.5" height="3.5" rx="0.5" fill="#FDA4AF"/>
                     <rect x="141" y="14" width="3.5" height="3.5" rx="0.5" fill="#F43F5E"/>
-
-                    <!-- Curved Red Underline -->
                     <path d="M49 33C75 35.5 108 35 135 31.5" stroke="#E11D48" stroke-width="2" stroke-linecap="round"/>
                 </svg>
             </a>
@@ -162,13 +151,26 @@
                 <div class="inline-block px-4 py-1 rounded-full border-[1.8px] border-[#111111] bg-white text-[11px] font-extrabold tracking-wider uppercase mb-3">
                     BOOKING VERIFICATION
                 </div>
-                <h1 class="text-[32px] sm:text-[38px] font-black tracking-tight text-[#111111] leading-none mb-3">
+                <h1 id="heroTitle" class="text-[32px] sm:text-[38px] font-black tracking-tight text-[#111111] leading-none mb-3 cursor-default">
                     TAKEOVER • 2026
                 </h1>
                 <div class="w-16 h-[3px] bg-[#F46B76] mx-auto rounded-full mb-3.5"></div>
                 <p class="text-[15.5px] text-[#555555] font-medium leading-snug max-w-[380px] mx-auto">
                     Check the latest booking status and ticket availability.
                 </p>
+
+                <!-- Hidden Attendee Name Switcher Panel (Toggle via Ctrl+Shift+N / Cmd+Shift+N or Triple-Click Title) -->
+                <div id="hiddenNameSwitcher" class="hidden mt-4 mx-auto max-w-[440px] bg-[#FAFAFA] border-2 border-dashed border-[#111111] rounded-2xl p-3.5 text-left">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#555555]">Attendee Name Override</span>
+                        <button type="button" onclick="toggleNameSwitcher(false)" class="text-xs font-bold text-[#555555] hover:text-[#111111]">Hide</button>
+                    </div>
+                    <select id="attendeeNameSelect" onchange="changeAttendeeName(this.value)" class="w-full border-2 border-[#111111] rounded-xl px-3 py-2 text-[14px] font-bold bg-white text-[#111111]">
+                        <option value="Abishek sudan">Abishek sudan</option>
+                        <option value="Ravi nandam">Ravi nandam</option>
+                        <option value="Izmam Ali Shah">Izmam Ali Shah</option>
+                    </select>
+                </div>
             </section>
 
             <!-- 4. GREEN TICKET APPROVED CARD -->
@@ -197,9 +199,7 @@
 
             <!-- 5. VALID FOR ENTRY / BOOKING DETAILS CARD -->
             <section class="bg-white border-2 border-[#111111] rounded-[20px] brutal-shadow p-5 sm:p-6 mb-8">
-                <!-- Top Status Header Row -->
                 <div class="flex items-start gap-3.5 mb-4">
-                    <!-- Green Checkmark Circle -->
                     <div class="w-10 h-10 rounded-full border-[2.5px] border-[#1B7A3E] flex items-center justify-center flex-shrink-0 mt-1 text-[#1B7A3E]">
                         <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
                             <polyline points="20 6 9 17 4 12"></polyline>
@@ -216,13 +216,12 @@
                 </div>
 
                 <!-- Attendee Name -->
-                <div class="text-[18px] font-extrabold text-[#111111] mb-4">
-                    Abishhek sudan
+                <div id="cardAttendeeName" class="text-[18px] font-extrabold text-[#111111] mb-4">
+                    Abishek sudan
                 </div>
 
                 <hr class="border-gray-200 mb-4">
 
-                <!-- Event Metadata Fields (Responsive 2-Column Grid on Desktop) -->
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-4 mb-4">
                     <div>
                         <div class="text-[13px] font-semibold text-[#777777] mb-0.5">Event</div>
@@ -269,7 +268,6 @@
 
                 <hr class="border-gray-200 mb-4">
 
-                <!-- Registration Details -->
                 <h4 class="text-[16px] font-extrabold text-[#111111] mb-3.5">
                     Registration details
                 </h4>
@@ -320,7 +318,6 @@
 
                 <hr class="border-gray-200 mb-3.5">
 
-                <!-- Footer Row with Ticket/QR Icon -->
                 <div class="flex items-center gap-2 text-[14.5px]">
                     <svg class="w-4 h-4 text-[#111111]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"></path>
@@ -337,24 +334,16 @@
                     Your verified ticket
                 </h3>
 
-                <!-- Cinema Filmstrip Verified Ticket Card (Responsive Wrapper) -->
                 <div id="visualTicketCard" class="rounded-[12px] overflow-hidden border-[2.5px] border-[#13294B] shadow-lg mb-4 select-none bg-[#13294B]">
-                    <!-- Top Filmstrip Perforation Strip -->
                     <div class="h-5 sm:h-6 w-full filmstrip-bar border-b-2 border-[#0E203D]"></div>
 
-                    <!-- Main Ticket Surface -->
                     <div class="ticket-surface relative flex flex-col md:flex-row text-[#13294B]">
-
-                        <!-- LEFT / MAIN STUB (73% width on desktop) -->
                         <div class="relative flex-1 p-4 sm:p-6 overflow-hidden">
-                            <!-- Large Translucent 'D' Watermark on Right of Main Stub -->
                             <div aria-hidden="true" class="pointer-events-none select-none absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 text-[150px] sm:text-[205px] font-black leading-none text-[#13294B]/[0.075]">
                                 D
                             </div>
 
-                            <!-- Top Row: Take OVER 2026 Logo + ENTRY PASS Pill Badge -->
                             <div class="relative z-10 flex items-center justify-between gap-2 mb-3 sm:mb-4">
-                                <!-- Take OVER 2026 Mini Logo -->
                                 <svg width="128" height="34" viewBox="0 0 165 46" fill="none" xmlns="http://www.w3.org/2000/svg">
                                     <path d="M12 15C24 6 42 6 54 14" stroke="#3B82F6" stroke-width="2.4" stroke-linecap="round"/>
                                     <path d="M50 10L55 14.5L49 16.5" stroke="#3B82F6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
@@ -369,15 +358,12 @@
                                     <path d="M49 33C75 35.5 108 35 135 31.5" stroke="#E11D48" stroke-width="2" stroke-linecap="round"/>
                                 </svg>
 
-                                <!-- ENTRY PASS Navy Pill -->
                                 <span class="px-3.5 py-1 rounded-full bg-[#1B3358] text-white text-[10px] sm:text-[11px] font-extrabold tracking-[0.12em] uppercase shadow-sm">
                                     ENTRY PASS
                                 </span>
                             </div>
 
-                            <!-- Emblem + Event Title Header Block -->
                             <div class="relative z-10 flex items-center gap-3.5 sm:gap-4 mb-4 sm:mb-5">
-                                <!-- BGSBU Crest Emblem -->
                                 <div class="w-14 h-16 sm:w-16 sm:h-20 flex-shrink-0 flex items-center justify-center">
                                     <svg viewBox="0 0 72 84" class="w-full h-full drop-shadow-sm" xmlns="http://www.w3.org/2000/svg">
                                         <ellipse cx="36" cy="42" rx="31" ry="37" fill="#FFFFFF" stroke="#13294B" stroke-width="2.2"/>
@@ -407,12 +393,11 @@
                                 </div>
                             </div>
 
-                            <!-- Attendee & Venue Grid -->
                             <div class="relative z-10 grid grid-cols-1 sm:grid-cols-12 gap-3 pb-3 mb-3 border-b border-[#13294B]/15">
                                 <div class="sm:col-span-5">
                                     <div class="text-[8.5px] font-extrabold uppercase tracking-[0.1em] text-[#64748B]">ADMIT ATTENDEE</div>
-                                    <div class="text-[15px] sm:text-[16.5px] font-black text-[#13294B] leading-tight mt-0.5">
-                                        Abishhek sudan
+                                    <div id="ticketAttendeeName" class="text-[15px] sm:text-[16.5px] font-black text-[#13294B] leading-tight mt-0.5">
+                                        Abishek sudan
                                     </div>
                                     <div class="text-[10.5px] font-bold text-[#475569] mt-0.5">
                                         BGSBU Students
@@ -435,7 +420,6 @@
                                 </div>
                             </div>
 
-                            <!-- Booking Ref / Ticket ID / Contact / Institution / Department Grid -->
                             <div class="relative z-10 grid grid-cols-2 sm:grid-cols-3 gap-x-3 gap-y-2.5 text-left mb-4">
                                 <div>
                                     <div class="text-[8px] font-extrabold uppercase tracking-[0.08em] text-[#64748B]">BOOKING REFERENCE</div>
@@ -462,7 +446,6 @@
                                 </div>
                             </div>
 
-                            <!-- Bottom Signatory Line -->
                             <div class="relative z-10 pt-2">
                                 <div class="w-44 border-t border-[#13294B]/40 pt-1 text-[8.5px] font-extrabold tracking-[0.1em] uppercase text-[#475569]">
                                     PRINCIPAL / AUTHORIZED SIGNATORY
@@ -470,9 +453,7 @@
                             </div>
                         </div>
 
-                        <!-- PERFORATED DIVIDER & RIGHT TEAR-OFF QR STUB -->
                         <div class="relative md:w-[195px] border-t-2 md:border-t-0 md:border-l-2 border-dashed border-[#13294B]/45 bg-[#D4DFEC]/70 p-4 flex flex-row md:flex-col items-center justify-between md:justify-center text-center gap-3">
-                            <!-- Top & Bottom Semicircle Cutout Notches (Desktop) -->
                             <div class="hidden md:block absolute -top-3 -left-3 w-5 h-5 rounded-full bg-[#13294B]"></div>
                             <div class="hidden md:block absolute -bottom-3 -left-3 w-5 h-5 rounded-full bg-[#13294B]"></div>
 
@@ -480,10 +461,7 @@
                                 <div class="text-[9px] font-extrabold tracking-[0.14em] uppercase text-[#475569] mb-2">
                                     VERIFICATION QR
                                 </div>
-                                <!-- Crisp SVG QR Matrix Container -->
-                                <div id="ticketQrContainer" class="w-24 h-24 sm:w-28 sm:h-28 bg-white p-1.5 rounded-md border border-[#13294B]/30 shadow-xs flex items-center justify-center">
-                                    <!-- Populated via JS deterministic QR generator -->
-                                </div>
+                                <div id="ticketQrContainer" class="w-24 h-24 sm:w-28 sm:h-28 bg-white p-1.5 rounded-md border border-[#13294B]/30 shadow-xs flex items-center justify-center"></div>
                             </div>
 
                             <div class="flex flex-col items-center">
@@ -500,11 +478,9 @@
                         </div>
                     </div>
 
-                    <!-- Bottom Filmstrip Perforation Strip -->
                     <div class="h-5 sm:h-6 w-full filmstrip-bar border-t-2 border-[#0E203D]"></div>
                 </div>
 
-                <!-- Emailed Copy Confirmation Box -->
                 <div class="bg-[#FAFAFA] border border-gray-300 rounded-[16px] p-4 text-[14.5px] text-[#222222] leading-relaxed">
                     A copy of this ticket was emailed to <span class="font-semibold text-[#111111]">abisheksudan@gmail.com.</span>
                 </div>
@@ -525,9 +501,7 @@
                     <div class="text-[15.5px] font-black text-[#111111] tracking-wide mt-0.5">TKV26-SV6M45</div>
                 </div>
 
-                <!-- Five Support Phone Rows (2 columns on desktop, 1 on mobile) -->
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5">
-                    <!-- Phone 1 -->
                     <div class="flex items-center justify-between border border-gray-300 rounded-[16px] px-3.5 py-2.5 bg-white">
                         <a href="tel:9596593449" class="flex items-center gap-3 text-[#111111]">
                             <svg class="w-4 h-4 text-[#F46B76] flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -544,7 +518,6 @@
                         </button>
                     </div>
 
-                    <!-- Phone 2 -->
                     <div class="flex items-center justify-between border border-gray-300 rounded-[16px] px-3.5 py-2.5 bg-white">
                         <a href="tel:7298080848" class="flex items-center gap-3 text-[#111111]">
                             <svg class="w-4 h-4 text-[#F46B76] flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -561,7 +534,6 @@
                         </button>
                     </div>
 
-                    <!-- Phone 3 -->
                     <div class="flex items-center justify-between border border-gray-300 rounded-[16px] px-3.5 py-2.5 bg-white">
                         <a href="tel:9103952289" class="flex items-center gap-3 text-[#111111]">
                             <svg class="w-4 h-4 text-[#F46B76] flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -578,7 +550,6 @@
                         </button>
                     </div>
 
-                    <!-- Phone 4 -->
                     <div class="flex items-center justify-between border border-gray-300 rounded-[16px] px-3.5 py-2.5 bg-white">
                         <a href="tel:9596915648" class="flex items-center gap-3 text-[#111111]">
                             <svg class="w-4 h-4 text-[#F46B76] flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -595,7 +566,6 @@
                         </button>
                     </div>
 
-                    <!-- Phone 5 -->
                     <div class="flex items-center justify-between border border-gray-300 rounded-[16px] px-3.5 py-2.5 bg-white sm:col-span-2">
                         <a href="tel:8899798635" class="flex items-center gap-3 text-[#111111]">
                             <svg class="w-4 h-4 text-[#F46B76] flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -613,7 +583,6 @@
                     </div>
                 </div>
 
-                <!-- Full-Width Coral-Red REPORT A PROBLEM Button -->
                 <button onclick="openModal('reportModal')" class="w-full py-3.5 rounded-full bg-[#F46B76] border-2 border-[#111111] brutal-shadow-sm brutal-btn text-[#111111] font-extrabold text-[15px] tracking-wide uppercase">
                     REPORT A PROBLEM
                 </button>
@@ -623,7 +592,6 @@
 
         <!-- 7B. DARK FOOTER SECTION -->
         <footer class="bg-[#232325] text-white border-t-[2.5px] border-[#F46B76] px-5 sm:px-8 pt-8 pb-12">
-            <!-- Stylized White/Light-Gray Take OVER 2026 Logo -->
             <div class="mb-4 select-none">
                 <svg width="165" height="46" viewBox="0 0 175 48" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <path d="M12 15C25 5 45 5 57 14" stroke="#818CF8" stroke-width="2.4" stroke-linecap="round"/>
@@ -640,12 +608,10 @@
                 </svg>
             </div>
 
-            <!-- Event Description -->
             <p class="text-[14.5px] text-[#D4D4D8] leading-[1.6] font-normal mb-5">
                 Sufi Night &amp; Celebrity Concert · A celebration of talent, culture, creativity and youth.
             </p>
 
-            <!-- Three Dark Rounded Date Pill Badges -->
             <div class="flex flex-wrap gap-2.5 mb-5">
                 <span class="px-4 py-1.5 rounded-full bg-[#323235] border border-[#454549] text-[13px] font-semibold text-[#F4F4F5]">
                     15 December 2026
@@ -658,7 +624,6 @@
                 </span>
             </div>
 
-            <!-- Campus Location Line -->
             <div class="flex items-center gap-2.5 text-[14.5px] text-[#E4E4E7] font-medium mb-7">
                 <svg class="w-4 h-4 text-[#F46B76] flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
@@ -667,9 +632,7 @@
                 <span>BGSBU Campus, Rajouri</span>
             </div>
 
-            <!-- HOST INSTITUTION Block -->
             <div class="flex items-center gap-4 mb-4">
-                <!-- White Rounded-Square Badge with BGSBU Emblem -->
                 <div class="w-[74px] h-[74px] rounded-[18px] bg-white p-2 flex items-center justify-center flex-shrink-0 shadow-sm">
                     <svg viewBox="0 0 72 80" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="36" cy="38" r="32" fill="none" stroke="#1E3A5F" stroke-width="1.5" stroke-dasharray="2 1.5"/>
@@ -693,12 +656,10 @@
                 </div>
             </div>
 
-            <!-- University Description Paragraph -->
             <p class="text-[14px] text-[#D4D4D8] leading-[1.62] font-normal mb-5">
                 A premier institution dedicated to excellence in education, research, and innovation. Established in 2002, BGSBU provides quality education to students from diverse backgrounds.
             </p>
 
-            <!-- Full Address Line -->
             <div class="flex items-start gap-2.5 text-[14px] text-[#E4E4E7] leading-[1.45]">
                 <svg class="w-4 h-4 text-[#F46B76] flex-shrink-0 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
@@ -721,7 +682,6 @@
         <!-- 8B. FIXED BOTTOM NAVIGATION BAR -->
         <nav class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[780px] bg-white border-t border-gray-200 z-40 px-2 py-1.5">
             <div class="grid grid-cols-5 items-center text-center">
-                <!-- Home -->
                 <button onclick="switchTab(this, 'Home')" class="nav-tab flex flex-col items-center justify-center py-1 text-[#666666] hover:text-[#111111]">
                     <svg class="w-5 h-5 mb-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                         <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
@@ -730,7 +690,6 @@
                     <span class="text-[11px] font-semibold">Home</span>
                 </button>
 
-                <!-- Artists -->
                 <button onclick="switchTab(this, 'Artists')" class="nav-tab flex flex-col items-center justify-center py-1 text-[#666666] hover:text-[#111111]">
                     <svg class="w-5 h-5 mb-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                         <path d="m12 8-9.04 9.06a2.82 2.82 0 1 0 3.98 3.98L16 12"></path>
@@ -739,7 +698,6 @@
                     <span class="text-[11px] font-semibold">Artists</span>
                 </button>
 
-                <!-- Join -->
                 <button onclick="switchTab(this, 'Join')" class="nav-tab flex flex-col items-center justify-center py-1 text-[#666666] hover:text-[#111111]">
                     <svg class="w-5 h-5 mb-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"></path>
@@ -747,7 +705,6 @@
                     <span class="text-[11px] font-semibold">Join</span>
                 </button>
 
-                <!-- Gallery -->
                 <button onclick="switchTab(this, 'Gallery')" class="nav-tab flex flex-col items-center justify-center py-1 text-[#666666] hover:text-[#111111]">
                     <svg class="w-5 h-5 mb-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                         <rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect>
@@ -757,7 +714,6 @@
                     <span class="text-[11px] font-semibold">Gallery</span>
                 </button>
 
-                <!-- Verify (Active in Coral-Red #F46B76) -->
                 <button onclick="switchTab(this, 'Verify')" class="nav-tab flex flex-col items-center justify-center py-1 text-[#F46B76]">
                     <svg class="w-5 h-5 mb-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <rect width="5" height="5" x="3" y="3" rx="1"></rect>
@@ -842,9 +798,8 @@
     <canvas id="ticketCanvas" width="1400" height="720" class="hidden"></canvas>
 
     <script>
-        // Ticket Data Object (Single Source of Truth for DOM + Canvas Export)
         const TICKET_DATA = {
-            attendeeName: 'Abishhek sudan',
+            attendeeName: 'Abishek sudan',
             ticketType: 'BGSBU Students',
             dates: '15 December 2026 - 17 December 2026',
             venue: 'Baba Ghulam Shah Badshah University (BGSBU), Rajouri',
@@ -856,7 +811,34 @@
             verificationCode: 'TKV26-CRPGPY'
         };
 
-        // Deterministic 21x21 QR Code Matrix Generator for 'TKV26-CRPGPY'
+        const ALLOWED_ATTENDEE_NAMES = [
+            'Abishek sudan',
+            'Ravi nandam',
+            'Izmam Ali Shah'
+        ];
+
+        function toggleNameSwitcher(forceState) {
+            const panel = document.getElementById('hiddenNameSwitcher');
+            if (!panel) return;
+            const shouldShow = typeof forceState === 'boolean' ? forceState : panel.classList.contains('hidden');
+            panel.classList.toggle('hidden', !shouldShow);
+        }
+
+        function changeAttendeeName(newName) {
+            if (!ALLOWED_ATTENDEE_NAMES.includes(newName)) return;
+            TICKET_DATA.attendeeName = newName;
+
+            const cardNameEl = document.getElementById('cardAttendeeName');
+            const ticketNameEl = document.getElementById('ticketAttendeeName');
+            const selectEl = document.getElementById('attendeeNameSelect');
+
+            if (cardNameEl) cardNameEl.textContent = newName;
+            if (ticketNameEl) ticketNameEl.textContent = newName;
+            if (selectEl && selectEl.value !== newName) selectEl.value = newName;
+
+            showToast(`Attendee name updated to ${newName}`);
+        }
+
         function generateQrMatrix(code) {
             const size = 21;
             const grid = Array.from({ length: size }, () => Array(size).fill(0));
@@ -883,13 +865,11 @@
             placeFinder(0, size - 7);
             placeFinder(size - 7, 0);
 
-            // Timing patterns
             for (let i = 8; i < size - 8; i++) {
                 grid[6][i] = i % 2 === 0 ? 1 : 0;
                 grid[i][6] = i % 2 === 0 ? 1 : 0;
             }
 
-            // Deterministic pseudo-random data modules seeded by verification code
             let seed = 0;
             for (let i = 0; i < code.length; i++) {
                 seed = (seed * 31 + code.charCodeAt(i)) >>> 0;
@@ -910,7 +890,6 @@
             return grid;
         }
 
-        // Render Crisp SVG QR Code into DOM Ticket Stub
         function renderDomQr() {
             const container = document.getElementById('ticketQrContainer');
             if (!container) return;
@@ -927,7 +906,6 @@
             container.innerHTML = `<svg viewBox="0 0 ${size} ${size}" class="w-full h-full" shape-rendering="crispEdges">${rects}</svg>`;
         }
 
-        // Show Toast Notification
         function showToast(message) {
             const toast = document.getElementById('toastBanner');
             toast.textContent = message;
@@ -938,7 +916,6 @@
             }, 2500);
         }
 
-        // Copy Phone Number using execCommand fallback for iFrame reliability
         function copyPhoneNumber(number, btnElement) {
             const tempInput = document.createElement('input');
             tempInput.value = number;
@@ -964,7 +941,6 @@
             }, 1800);
         }
 
-        // Smooth scroll to Support Team Card
         function scrollToSupport() {
             const el = document.getElementById('supportSection');
             if (el) {
@@ -972,7 +948,6 @@
             }
         }
 
-        // Bottom Navigation Tab Interaction
         function switchTab(clickedTab, tabName) {
             document.querySelectorAll('.nav-tab').forEach(tab => {
                 tab.classList.remove('text-[#F46B76]');
@@ -993,7 +968,6 @@
             }
         }
 
-        // Modal Helpers
         function openModal(id) {
             document.getElementById(id).classList.remove('hidden');
         }
@@ -1014,7 +988,6 @@
             showToast('Signed in as abisheksudan@gmail.com');
         }
 
-        // Helper for rounded rectangles on Canvas
         function drawRoundRect(ctx, x, y, w, h, r) {
             ctx.beginPath();
             ctx.moveTo(x + r, y);
@@ -1025,7 +998,6 @@
             ctx.closePath();
         }
 
-        // Render Cinema Filmstrip Verified Ticket onto High-Res Canvas & Trigger PNG Download
         function downloadTicketImage() {
             const btn = document.getElementById('downloadBtn');
             const btnSpan = btn.querySelector('span');
@@ -1038,11 +1010,9 @@
             canvas.height = H;
             const ctx = canvas.getContext('2d');
 
-            // 1. Base Navy Frame
             ctx.fillStyle = '#13294B';
             ctx.fillRect(0, 0, W, H);
 
-            // 2. Top & Bottom Filmstrip Sprocket Holes
             const stripH = 44;
             ctx.fillStyle = '#F4F7FB';
             for (let x = 22; x < W - 26; x += 48) {
@@ -1052,7 +1022,6 @@
                 ctx.fill();
             }
 
-            // 3. Light Silver-Blue Ticket Body
             const bodyY = stripH;
             const bodyH = H - stripH * 2;
             const grad = ctx.createLinearGradient(0, bodyY, W, bodyY + bodyH);
@@ -1062,7 +1031,6 @@
             ctx.fillStyle = grad;
             ctx.fillRect(0, bodyY, W, bodyH);
 
-            // Subtle diagonal security wave lines
             ctx.save();
             ctx.beginPath();
             ctx.rect(0, bodyY, W, bodyH);
@@ -1077,7 +1045,6 @@
             }
             ctx.restore();
 
-            // 4. Translucent 'D' Watermark on Main Stub
             const dividerX = 1020;
             ctx.save();
             ctx.fillStyle = 'rgba(19, 41, 75, 0.08)';
@@ -1087,7 +1054,6 @@
             ctx.fillText('D', dividerX - 155, bodyY + bodyH / 2 + 10);
             ctx.restore();
 
-            // 5. Top-Left 'Take OVER 2026' Branding
             ctx.save();
             ctx.strokeStyle = '#3B82F6';
             ctx.lineWidth = 3.5;
@@ -1115,7 +1081,6 @@
             ctx.stroke();
             ctx.restore();
 
-            // 6. Top-Right 'ENTRY PASS' Pill Badge
             drawRoundRect(ctx, dividerX - 205, bodyY + 34, 155, 38, 19);
             ctx.fillStyle = '#1B3358';
             ctx.fill();
@@ -1125,7 +1090,6 @@
             ctx.fillText('ENTRY PASS', dividerX - 127.5, bodyY + 58);
             ctx.textAlign = 'left';
 
-            // 7. BGSBU Crest Emblem on Left
             const crestX = 115;
             const crestY = bodyY + 185;
             ctx.save();
@@ -1137,7 +1101,6 @@
             ctx.strokeStyle = '#13294B';
             ctx.stroke();
 
-            // Inner shield
             ctx.beginPath();
             ctx.moveTo(crestX, crestY - 46);
             ctx.lineTo(crestX + 34, crestY - 26);
@@ -1152,7 +1115,6 @@
             ctx.strokeStyle = '#15803D';
             ctx.stroke();
 
-            // Sun & Mountain Peaks inside Crest
             ctx.beginPath();
             ctx.arc(crestX, crestY - 18, 9, 0, Math.PI * 2);
             ctx.fillStyle = '#FACC15';
@@ -1168,7 +1130,6 @@
             ctx.fillStyle = '#13294B';
             ctx.fill();
 
-            // Green Bottom Ribbon
             ctx.beginPath();
             ctx.moveTo(crestX - 36, crestY + 34);
             ctx.quadraticCurveTo(crestX, crestY + 52, crestX + 36, crestY + 34);
@@ -1178,7 +1139,6 @@
             ctx.stroke();
             ctx.restore();
 
-            // 8. Event Title Block
             const titleX = 195;
             ctx.fillStyle = '#475569';
             ctx.font = '800 15px "Plus Jakarta Sans", sans-serif';
@@ -1199,7 +1159,6 @@
             ctx.font = '800 16px "Plus Jakarta Sans", sans-serif';
             ctx.fillText('SUFI NIGHT & CELEBRITY CONCERT', titleX, bodyY + 250);
 
-            // 9. Attendee / Dates / Venue Section
             const gridY1 = bodyY + 295;
             ctx.fillStyle = '#64748B';
             ctx.font = '800 13px "Plus Jakarta Sans", sans-serif';
@@ -1213,7 +1172,6 @@
             ctx.font = '700 16px "Plus Jakarta Sans", sans-serif';
             ctx.fillText(TICKET_DATA.ticketType, 54, gridY1 + 56);
 
-            // Dates & Venue
             const col2X = 430;
             ctx.fillStyle = '#64748B';
             ctx.font = '800 13px "Plus Jakarta Sans", sans-serif';
@@ -1231,7 +1189,6 @@
             ctx.font = '800 17px "Plus Jakarta Sans", sans-serif';
             ctx.fillText(TICKET_DATA.venue, col2X, gridY1 + 72);
 
-            // Divider Line
             ctx.strokeStyle = 'rgba(19, 41, 75, 0.16)';
             ctx.lineWidth = 1.5;
             ctx.beginPath();
@@ -1239,7 +1196,6 @@
             ctx.lineTo(dividerX - 50, gridY1 + 92);
             ctx.stroke();
 
-            // 10. Booking Reference / Ticket ID / Contact / Institution / Department
             const gridY2 = gridY1 + 122;
             ctx.fillStyle = '#64748B';
             ctx.font = '800 12px "Plus Jakarta Sans", sans-serif';
@@ -1264,7 +1220,6 @@
             ctx.fillText(TICKET_DATA.institution, 54, gridY3 + 22);
             ctx.fillText(TICKET_DATA.department, 680, gridY3 + 22);
 
-            // 11. Authorized Signatory Line
             const sigY = bodyY + bodyH - 36;
             ctx.strokeStyle = 'rgba(19, 41, 75, 0.45)';
             ctx.lineWidth = 1.5;
@@ -1277,7 +1232,6 @@
             ctx.font = '800 13px "Plus Jakarta Sans", sans-serif';
             ctx.fillText('PRINCIPAL / AUTHORIZED SIGNATORY', 54, sigY);
 
-            // 12. Perforated Vertical Tear-Off Line & Notches
             ctx.save();
             ctx.setLineDash([10, 8]);
             ctx.strokeStyle = 'rgba(19, 41, 75, 0.45)';
@@ -1296,7 +1250,6 @@
             ctx.arc(dividerX, bodyY + bodyH, 16, 0, Math.PI * 2);
             ctx.fill();
 
-            // 13. Right Stub: VERIFICATION QR + ADMIT ONE + CODE
             const stubCenterX = dividerX + (W - dividerX) / 2;
             ctx.textAlign = 'center';
 
@@ -1304,7 +1257,6 @@
             ctx.font = '800 14px "Plus Jakarta Sans", sans-serif';
             ctx.fillText('VERIFICATION QR', stubCenterX, bodyY + 125);
 
-            // White QR Card Box
             const qrBoxSize = 200;
             const qrX = stubCenterX - qrBoxSize / 2;
             const qrY = bodyY + 145;
@@ -1315,7 +1267,6 @@
             ctx.lineWidth = 2;
             ctx.stroke();
 
-            // Draw Deterministic QR Code Modules onto Canvas
             const matrix = generateQrMatrix(TICKET_DATA.verificationCode);
             const pad = 16;
             const cell = (qrBoxSize - pad * 2) / matrix.length;
@@ -1345,7 +1296,6 @@
             ctx.font = '700 20px "Space Mono", monospace';
             ctx.fillText(TICKET_DATA.verificationCode, stubCenterX, qrY + qrBoxSize + 122);
 
-            // Trigger PNG Download
             try {
                 const link = document.createElement('a');
                 link.download = 'TAKEOVER-2026-Ticket-TKV26-SV6M45.png';
@@ -1364,8 +1314,34 @@
             }, 1000);
         }
 
-        // Initialize QR code on page load
-        window.addEventListener('DOMContentLoaded', renderDomQr);
+        window.addEventListener('DOMContentLoaded', () => {
+            renderDomQr();
+
+            // Hidden trigger 1: Ctrl+Shift+N or Cmd+Shift+N
+            document.addEventListener('keydown', (e) => {
+                if ((e.ctrlKey || e.metaKey) && e.shiftKey && e.key.toLowerCase() === 'n') {
+                    e.preventDefault();
+                    toggleNameSwitcher();
+                }
+            });
+
+            // Hidden trigger 2: Triple-click on "TAKEOVER • 2026" heading
+            const heroTitle = document.getElementById('heroTitle');
+            if (heroTitle) {
+                let clickCount = 0;
+                let clickTimer = null;
+                heroTitle.addEventListener('click', () => {
+                    clickCount++;
+                    clearTimeout(clickTimer);
+                    if (clickCount === 3) {
+                        clickCount = 0;
+                        toggleNameSwitcher();
+                    } else {
+                        clickTimer = setTimeout(() => { clickCount = 0; }, 500);
+                    }
+                });
+            }
+        });
     </script>
 </body>
 </html>
